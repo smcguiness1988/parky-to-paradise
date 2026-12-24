@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From Parky to Paradise</title>
+<meta name="theme-color" content="#00703c">
+<meta name="apple-mobile-web-app-title" content="Parky to Paradise">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{color-scheme:light;--g:#00703c;--d:#04361f;--m:#e3f3e9;--y:#ffd23f;--ink:#0b2417}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{margin:0;-webkit-tap-highlight-color:transparent;background:#fff;color:var(--ink);font:20px/1.45 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,.big,.cue,.clock{font-family:Arial,Helvetica,sans-serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,6.5vw,48px)}h2{font-size:28px}
+p{margin:.4em 0;max-width:62ch}
+.wrap{max-width:860px;margin:auto;padding:24px 20px}
+.hero{background:var(--g);color:#fff}
+.hero .wrap{padding-bottom:12px}
+.hero svg{display:block;width:100%;height:clamp(170px,32vw,300px)}
+.brand{display:flex;align-items:center;gap:16px}.brand .clover{width:clamp(60px,12vw,88px)}.clover{flex:none;display:block;height:auto!important}.today{display:flex;align-items:center;gap:20px}.today .clover{width:112px}.today p{margin:0}
+.wall{position:relative;aspect-ratio:5/6;max-width:460px;margin-top:14px;background:#b9cfc2;overflow:hidden;border-radius:6px}.wall svg,.wall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tiles{position:absolute;inset:0;display:grid;grid-template:repeat(6,1fr)/repeat(5,1fr)}.tiles i{border:2px solid #b9cfc2;background:#e9f3ed}.tiles .laid{background:none;box-shadow:inset 3px 3px 0 #ffffff80}video{width:100%;max-height:65vh;background:#000;border-radius:16px}input[type=file]{padding:12px;font-size:17px}input[type=time]{-webkit-appearance:none;appearance:none;text-align:left}input::-webkit-date-and-time-value{text-align:left}
+.next{background:var(--d);color:#fff}.next .note{color:#cfe8d9}.up{margin:0 0 4px;font-weight:700;color:var(--g)}.next .up{color:var(--y)}.calm{background:var(--m)}.slim .wrap{padding-bottom:22px}
+.hoops{height:36px;background:repeating-linear-gradient(var(--g) 0 12px,#fff 12px 24px)}
+button,a.btn{font:700 24px/1.2 Arial,Helvetica,sans-serif;min-height:76px;padding:16px 24px;border-radius:16px;border:3px solid var(--g);background:#fff;color:var(--g);cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;width:100%;touch-action:manipulation}
+button.go,a.go{background:var(--g);color:#fff}
+button.gold,a.gold{background:var(--y);color:var(--d);border-color:var(--y);min-height:104px;font-size:30px}
+button.small,a.small{min-height:56px;font-size:19px;padding:10px 18px;width:auto}
+:focus-visible{outline:5px solid #1457d9;outline-offset:3px}
+.stack{display:grid;gap:18px}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.voice{background:var(--d);color:#fff}
+.wrap>.dose:first-of-type{margin-top:12px}.dose{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;align-items:center;padding:16px 0;border-top:3px solid var(--m)}
+.dose .big{font-size:36px}
+.done{background:var(--m);border-radius:16px;padding:14px 18px;font-weight:700;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.note{font-size:18px;color:#33513f}.voice .note{color:#cfe8d9}
+.road{position:relative;height:30px;border-radius:15px;background:var(--m);overflow:hidden;margin:14px 0 8px}
+.road i{display:block;height:100%;background:var(--g);border-radius:15px}
+.stops{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:18px}
+.stops .on{font-weight:700;color:var(--g)}
+.cue{font-size:clamp(38px,9vw,68px);text-align:center;border-radius:24px;padding:34px 16px;background:var(--m);min-height:190px;display:grid;place-items:center}
+.cue.long{font-size:clamp(28px,6vw,46px)}.cue.voiceon{background:var(--y)}
+.clock{font-size:28px;color:var(--g)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.text{font-size:27px;line-height:1.5;white-space:pre-line;background:var(--m);padding:22px;border-radius:16px}
+.meter{height:44px;background:#dcebe2;border-radius:12px;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--g)}
+.right{background:var(--g)!important;color:#fff!important}.wrong{background:#fff!important;border-style:dashed;color:#5a5a5a}
+label{display:block;font-weight:700}
+input{font:inherit;min-height:60px;width:100%;padding:8px 14px;border:3px solid var(--g);border-radius:12px;background:#fff;color:var(--ink)}
+.set{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:12px;align-items:end;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{text-align:left;padding:10px 6px;border-bottom:2px solid var(--m)}
+input[type=time]{padding-inline:10px}@media(max-width:379px){.set.set{grid-template-columns:1fr}}
+@media(max-width:520px){.dose{grid-template-columns:1fr}.set{grid-template-columns:1fr 1fr}.set button{grid-column:1/-1}}
+</style></head><body>
+<main id="app"></main>
+<script>
+{
+const KEY='jims-road-v1';
+const ALONE=true; /* true in the stand-alone file: everything stays on the phone and nothing needs Claude */
+let S={doses:[],log:{},voice:{},miles:0,q:{},clip:0,coach:true,level:2,easy:0,felt:{},seeded:false,tiles:{},seen:{},role:null,auto:false,synced:false,dirty:{},coachVoice:'',msgs:[],wallPic:''};
+/* if the saved copy can't be read just now, never write over it */
+let raw=null,loadOK=true;try{raw=localStorage.getItem(KEY)}catch(e){loadOK=false}
+try{if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
+if(!S.seeded){if(!S.doses.length)S.doses=['12:00','16:00','17:00'].map((t,i)=>({id:'s'+i,t,n:''}));S.seeded=true}
+for(const f of ['log','voice','felt','tiles','dirty','seen','q'])if(!S[f]||typeof S[f]!=='object')S[f]={};
+if(!Array.isArray(S.msgs))S.msgs=[];
+let saveOK=true;
+/* save('cfg') or save(dayKey) also queues that record for the online copy */
+const save=(...w)=>{for(const k of w)S.dirty[k]=(S.dirty[k]||0)+1;if(!loadOK)saveOK=false;else try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saveOK=false}if(w.length)flush()};
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pad=n=>String(n).padStart(2,'0');
+const key=(d=new Date())=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const hm=d=>pad(d.getHours())+':'+pad(d.getMinutes());
+const nice=t=>{const h=+t.slice(0,2),m=t.slice(3);return (h%12||12)+(m==='00'?'':':'+m)+(h<12?'am':'pm')};
+const dayNo=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+const TRIP=200,DOSE=5,VOICE=20;
+const STOPS=[['Home',0],['Lancaster',40],['Penrith',85],['Carlisle',105],['Gretna',115],['Lockerbie',135],['Hamilton',185],['Celtic Park',200]];
+
+const PHRASES=["Good morning! How are you?","Come on you Bhoys in green!","Celtic two, Inter Milan one!","I'd like a cup of tea, please.","Hail! Hail!","What time is kick-off?","That was never a penalty!","Measure twice, cut once.","Could you pass me the paper?","Larsson! What a goal!","It's good to hear from you.","The Lisbon Lions, nineteen sixty-seven.","I'll have the fish and chips.","Speak up, ref, we can't hear you!","Come on the Wire!","See you on Saturday.","This is Jim speaking.","Power to the people!","Put the kettle on, will you?","We're on the road to Parkhead!"];
+const SPEECHES=[
+["Chief Joseph, Washington, 1879","Treat all men alike. Give them all the same law. Give them all an even chance to live and grow.\n\nAll men were made by the same Great Spirit Chief. They are all brothers. The earth is the mother of all people, and all people should have equal rights upon it."],
+["Robert Burns, A Man's a Man for A' That","Then let us pray that come it may,\n(As come it will for a' that,)\nThat Sense and Worth, o'er a' the earth,\nShall bear the gree, an' a' that.\n\nFor a' that, an' a' that,\nIt's comin yet for a' that,\nThat Man to Man, the world o'er,\nShall brithers be for a' that."],
+["Frederick Douglass, 1857","If there is no struggle there is no progress. Those who profess to favor freedom and yet deprecate agitation are men who want crops without plowing up the ground; they want rain without thunder and lightning.\n\nPower concedes nothing without a demand. It never did and it never will."],
+["Martin Luther King, Washington, 1963","I have a dream.","Read along with Dr King. Open the speech, then say his words with him, big and proud.","Martin Luther King I Have a Dream speech with subtitles"],
+["Eugene Debs, to the court, 1918","Years ago I recognized my kinship with all living beings, and I made up my mind that I was not one bit better than the meanest on earth.\n\nI said then, and I say now, that while there is a lower class, I am in it, and while there is a criminal element, I am of it, and while there is a soul in prison, I am not free."],
+["Red Jacket of the Seneca, 1805","Brother, listen to what we say. There was a time when our forefathers owned this great island. Their seats extended from the rising to the setting sun.\n\nThe Great Spirit had made it for the use of Indians. He had created the buffalo, the deer, and other animals for food."],
+["Shelley, The Masque of Anarchy, 1819","Rise like Lions after slumber\nIn unvanquishable number,\nShake your chains to earth like dew\nWhich in sleep had fallen on you.\nYe are many, they are few."],
+["Jimmy Reid, Glasgow University, 1972","A rat race is for rats.","The Clydeside shipyard leader's famous address. Open it and speak along with the parts you like best.","Jimmy Reid Glasgow University rectorial address alienation"],
+["Chief Joseph, Washington, 1879","Let me be a free man, free to travel, free to stop, free to work, free to trade where I choose, free to choose my own teachers, free to follow the religion of my fathers, free to think and talk and act for myself, and I will obey every law or submit to the penalty."],
+["Abraham Lincoln, Gettysburg, 1863","Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal."]
+];
+const STORIES=["Tell me about the first Celtic match you ever went to.","What was the hardest tiling job you ever did, and how did you crack it?","Describe the street you grew up on in Glasgow. Who lived there?","Who was the best footballer you ever saw in the flesh, and why?","Tell me about your first day at work.","If you ran the country for a day, what would you change first?","Tell me about a great night out, from start to finish.","What did your mum or dad always used to say?","Pick your all-time Celtic eleven, and make the case for each one.","Tell me about someone who stood up for what was right.","What brought you to the north of England, and what did you make of it?","Tell me about the best holiday you ever had."];
+/* our own words, not real commentary */
+const COMMS=[
+["Lisbon, 25 May 1967","Celtic are a goal down in the European Cup final, but they keep on coming!\n\nCraig rolls it back. Gemmell hits it... what a goal! Celtic are level!\n\nNow there are only minutes left. Murdoch shoots, Chalmers gets a touch... it's in! It's in! Celtic are going to be the champions of Europe!"],
+["Celtic Park, 27 August 2000","Here comes Larsson. He's got the ball at his feet and he's running at the Rangers defence.\n\nHe slips it past Konterman. The keeper's off his line. Surely he won't try it from there...\n\nHe's chipped him! Oh, that is magnificent! Henrik Larsson, take a bow!"],
+["Celtic Park, 21 November 2006","Free kick to Celtic, a long way out. Manchester United line up the wall.\n\nNakamura takes a look. The whole ground is holding its breath. Up he steps with that left foot...\n\nIt's in the top corner! Nakamura! Van der Sar couldn't get near it! Celtic Park has gone wild!"],
+["Celtic Park, 7 November 2012","Celtic lead mighty Barcelona by a goal to nil. The big kick comes forward from Forster.\n\nIt's missed in the middle! Tony Watt is through. He's eighteen years old and he's all on his own...\n\nHe's scored! Two nil! Tony Watt! Can you believe what you are seeing?"],
+["Mendoza, 11 June 1978","Scotland need goals against the Netherlands. Gemmill picks it up on the right.\n\nHe goes past one. He goes past two. He's through the middle of them all...\n\nWhat a goal! Archie Gemmill! That's one of the greatest goals the World Cup has ever seen!"],
+["Hampden Park, 27 May 2017","The rain is pouring down at Hampden and we are into added time. It's one each.\n\nRogic picks it up and drives at the Aberdeen defence. He's into the box. He's still going...\n\nHe's done it! Tom Rogic! Celtic win the treble, and they've gone the whole season unbeaten!"]];
+const TALK={speech:['Take the platform',"Now a speech. Take a breath at every full stop, and speak to the whole hall."],story:['Tell us a story',"Now a story, in your own words. Nice and loud, as if the whole pub is listening."],comm:['On the commentary',"You're the commentator now. Start steady, then build it up until the roof comes off."]};
+/* each day: speech, then story, then commentary */
+const talk=n=>{const j=Math.floor(n/3);if(n%3===0)return{k:'speech',p:SPEECHES[j%SPEECHES.length]};if(n%3===1)return{k:'story',p:['Your turn, Jim',STORIES[j%STORIES.length]]};return{k:'comm',p:COMMS[j%COMMS.length]}};
+const talkLine=()=>{const t=talk(dayNo());return t.k==='story'?'a story to tell':t.k==='comm'?'commentary from '+t.p[0]:t.p[0]};
+const SONGS=[["You'll Never Walk Alone","Gerry and the Pacemakers"],["Sweet Dreams","Eurythmics"],["Someone Like You","Adele"],["Seventeen Going Under","Sam Fender"],["I'm Gonna Be (500 Miles)","The Proclaimers"],["There Must Be an Angel","Eurythmics"],["Rolling in the Deep","Adele"],["Caledonia","Dougie MacLean"],["Why","Annie Lennox"],["Hypersonic Missiles","Sam Fender"],["Just Can't Get Enough","Depeche Mode"],["Make You Feel My Love","Adele"],["Dignity","Deacon Blue"]];
+const CLIPS=[["Larsson's chip in the 6-2 win over Rangers, 2000","Celtic 6-2 Rangers Larsson chip 2000"],["Nakamura's free kick against Manchester United, 2006","Nakamura free kick Celtic Manchester United 2006"],["The Lisbon Lions win the European Cup, 1967","Celtic Inter Milan 1967 European Cup final goals"],["Tony Watt's goal against Barcelona, 2012","Tony Watt goal Celtic 2-1 Barcelona 2012"],["Celtic 3-1 Hearts on the final day, 2026","Celtic 3-1 Hearts May 2026 title highlights"],["Archie Gemmill against the Netherlands, 1978","Archie Gemmill goal Holland 1978"],["Tom Rogic wins the treble, 2017","Tom Rogic Scottish Cup final 2017 winner Aberdeen"],["James McFadden in Paris, 2007","McFadden goal France Scotland 2007"],["Henrik Larsson's best Celtic goals","Henrik Larsson best Celtic goals"],["Lubo Moravcik's magic","Lubomir Moravcik Celtic goals skills"]];
+/* first answer is the right one; answers are shuffled on screen */
+const QUIZ={
+celtic:["Celtic quiz",[
+["Who did Celtic beat in the 1967 European Cup final?","Inter Milan","Real Madrid","Benfica"],
+["Who captained the Lisbon Lions?","Billy McNeill","Bobby Murdoch","Jimmy Johnstone"],
+["Who scored the winner in Lisbon?","Stevie Chalmers","Bobby Lennox","Tommy Gemmell"],
+["Which Brother founded Celtic?","Brother Walfrid","Brother Benedict","Brother Aidan"],
+["Which club did Henrik Larsson join Celtic from?","Feyenoord","Helsingborg","Ajax"],
+["Which city hosted the 2003 UEFA Cup final?","Seville","Porto","Madrid"],
+["Who scored the free kick that beat Manchester United 1-0 in 2006?","Shunsuke Nakamura","Neil Lennon","Aiden McGeady"],
+["Who is Celtic's all-time record goalscorer?","Jimmy McGrory","Henrik Larsson","Bobby Lennox"],
+["What was the score when Celtic beat Barcelona in 2012?","2-1","1-0","3-2"],
+["Who managed the unbeaten treble season of 2016-17?","Brendan Rodgers","Neil Lennon","Ronny Deila"],
+["Who did Celtic beat on the final day to win the 2026 title?","Hearts","Rangers","Hibernian"],
+["Who managed Celtic to nine titles in a row from 1966?","Jock Stein","Billy McNeill","Jimmy McGrory"]]],
+scotland:["Scotland quiz",[
+["What was the score when Scotland beat England at Wembley in 1967?","3-2","2-0","5-1"],
+["Who scored that famous solo goal against the Netherlands in 1978?","Archie Gemmill","Kenny Dalglish","Joe Jordan"],
+["Who has the most Scotland caps in the men's team?","Kenny Dalglish","Jim Leighton","Denis Law"],
+["Who did Scotland play in the opening match of the 1998 World Cup?","Brazil","Norway","Morocco"],
+["Who scored Scotland's penalty in that match?","John Collins","Gary McAllister","Craig Burley"],
+["Who scored the winner away to France in 2007?","James McFadden","Kenny Miller","Barry Ferguson"],
+["Who saved the penalty in Serbia that sent Scotland to the Euros?","David Marshall","Craig Gordon","Allan McGregor"],
+["Which team did Scotland beat 4-2 to reach the 2026 World Cup?","Denmark","Greece","Belarus"],
+["What was the score in the first official international, Scotland v England in 1872?","0-0","1-0","2-2"]]],
+england:["English football quiz",[
+["Who scored a hat-trick in the 1966 World Cup final?","Geoff Hurst","Bobby Charlton","Roger Hunt"],
+["Which club won the Premier League at 5,000-1 in 2016?","Leicester City","Southampton","Everton"],
+["Who managed Nottingham Forest to two European Cups?","Brian Clough","Bob Paisley","Ron Atkinson"],
+["Which great Liverpool manager came from Glenbuck in Ayrshire?","Bill Shankly","Matt Busby","George Graham"],
+["Who managed Manchester United to the 1968 European Cup?","Matt Busby","Tommy Docherty","Alex Ferguson"],
+["Who scored a hat-trick in the 1953 'Matthews Final'?","Stan Mortensen","Stanley Matthews","Nat Lofthouse"],
+["Which club went unbeaten to win the league in 2003-04?","Arsenal","Chelsea","Manchester United"],
+["Sam Fender's team won the League Cup in 2025. Who are they?","Newcastle United","Sunderland","Middlesbrough"],
+["Who did Sunderland shock in the 1973 FA Cup final?","Leeds United","Liverpool","Arsenal"]]],
+wire:["Warrington and rugby league quiz",[
+["What is Warrington's nickname?","The Wire","The Tykes","The Chemics"],
+["Where do Warrington play their home games?","Halliwell Jones Stadium","Headingley","Craven Park"],
+["Who did Warrington beat in the 2019 Challenge Cup final?","St Helens","Wigan","Hull FC"],
+["How many players are in a rugby league team on the pitch?","13","15","11"],
+["How many points is a try worth in rugby league?","4","5","3"],
+["What are Warrington's traditional colours?","Primrose and blue","Cherry and white","Black and white"]]]};
+
+/* voice session */
+const LEAD=10, IN=6; /* seconds to get ready before each part, and to breathe in before each effort */
+const seq=(parts,s)=>{let L=parts.reduce((a,p)=>a+p[1],0),t=s%L;for(const p of parts){if(t<p[1])return[p[0],Math.ceil(p[1]-t),!!p[2]];t-=p[1]}};
+/* hold: seconds on the Ahhh (never more than 10), rest, slide, line: seconds per phrase, talk: speech and song */
+const LEVELS=[null,
+{n:'Gentle',d:'5-second Ahhhs, short lines, longer rests',hold:5,rest:6,slide:4,line:5,talk:120},
+{n:'Steady',d:'8-second Ahhhs, everyday lines',hold:8,rest:5,slide:5,line:6,talk:120},
+{n:'Strong',d:'10-second Ahhhs, everyday lines, shorter rests',hold:10,rest:4,slide:6,line:6,talk:120},
+{n:'Full voice',d:'10-second Ahhhs, long lines in one breath, longer speech and song',hold:10,rest:3,slide:6,line:9,talk:150}];
+const LONG=["We're on the road to Parkhead, and nobody is going to stop us now!","The Lisbon Lions were all born within thirty miles of Celtic Park.","I'll have the fish and chips with mushy peas, and a pot of tea, please.","Hello, this is Jim speaking. I'm ringing about my appointment on Tuesday.","Larsson goes past the defender, looks up, and chips it over the keeper!","Every worker deserves fair pay, a decent home and a proper holiday.","Could you turn the telly up a bit? The second half is about to start.","A good tiler gets the first row right, and the rest of the wall follows.","It's a grand old day for a trip up the motorway to Glasgow.","Never mind the weather forecast, just bring your scarf and a warm coat."];
+const SHORT=PHRASES.filter(p=>p.length<27);
+const plan=l=>{const L=LEVELS[l],P=l===1?SHORT:l===4?LONG:PHRASES,slide=3+IN+L.slide;return [
+{n:'Warm up',len:60,say:"Sit up tall, feet flat on the floor, shoulders loose. Breathe in slowly, then let it all go.",cue:s=>seq([['Breathe in',4],['Breathe out',6]],s)},
+{n:'The big Ahhh',len:5*(IN+L.hold+L.rest),say:"Take a big breath and say a long, strong, steady Ahhh. Think of the back row of the Jock Stein Stand. Strong, never strained.",cue:s=>seq([['Breathe in',IN],['Ahhhh!',L.hold,1],['Rest',L.rest]],s)},
+{n:'Up and down',len:4*slide,say:"Slide your voice from low to high, then from high to low, like a siren.",cue:s=>seq([['Breathe in',IN],['Slide up',L.slide,1],['Rest',3],['Breathe in',IN],['Slide down',L.slide,1],['Rest',3]],s)},
+{n:'Shout it from the stands',len:8*(IN+L.line),say:"Say each line big and clear, as if I'm at the other end of the room.",cue:s=>{const i=Math.floor(s/(IN+L.line)),c=seq([['Breathe in',IN],['x',L.line,1]],s);if(c[2])c[0]=P[(dayNo()*8+i)%P.length];return c}},
+{n:'Take the platform',len:L.talk,hold:1,say:"Now a speech. Take a breath at every full stop, and speak to the whole hall.",kind:'speech'},
+{n:'Sing it',len:L.talk,hold:1,say:"Time for a song. Sing out, nice and strong.",kind:'song'},
+{n:'Cool down',len:30,say:"Lovely work. Hum gently, let your shoulders drop, and have a sip of water.",cue:s=>seq([['Breathe in',4],['Gentle hum',6]],s)}]};
+let STEPS=plan(S.level);
+/* keep the screen awake during a session where the phone allows it */
+let lock=null;
+const awake=async()=>{try{if(!lock){const l=await navigator.wakeLock.request('screen');if(view!=='voice'){l.release();return}lock=l;l.addEventListener('release',()=>{if(lock===l)lock=null})}}catch(e){}};
+const asleep=()=>{try{lock?.release()}catch(e){}lock=null};
+const pauseIt=()=>{V.at=el();V.paused=true;hush();render()};
+let view='home',V=null,Q=null,why='',tick=null,mic=null,level=0,micMsg='',tts=null,back=false;
+window.claude?.use?.('tts').then(t=>{tts=t}).catch(()=>{});
+/* the coach's voice: a Scottish voice if this device has one, else a British woman's.
+   Claude's own voice is used where it is on offer and no device voice has been picked. */
+let voices=[];
+const scot=v=>/sct|scot/i.test(v.lang)||/fiona/i.test(v.name);
+const rank=v=>scot(v)?0:/^en[-_]GB/i.test(v.lang)?(/female|kate|serena|martha|stephanie|libby|sonia|hazel|susan|maisie/i.test(v.name)?1:2):/^en[-_]IE/i.test(v.lang)?3:4;
+const accent=v=>scot(v)?'Scottish':({gb:'British',ie:'Irish',au:'Australian',us:'American',in:'Indian',za:'South African',nz:'New Zealand',ca:'Canadian'})[(v.lang.split(/[-_]/)[1]||'').toLowerCase()]||v.lang;
+const cvList=()=>{const a=[...voices].sort((x,y)=>rank(x)-rank(y)),near=a.filter(v=>rank(v)<4).slice(0,10);return near.length>1?near:a.slice(0,8)};
+const loadVoices=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^en([-_]|$)/i.test(v.lang))}catch(e){voices=[]}if(view==='family')refresh()};
+try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}
+const speak=(t,force)=>{if(!S.coach&&!force)return;const mine=voices.find(v=>v.voiceURI===S.coachVoice);
+ if(tts&&!mine){tts.speak(t,{language:'en-GB',rate:.9}).catch(()=>{});return}
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t),v=mine||cvList()[0];if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
+const hush=()=>{try{tts?.stop();speechSynthesis.cancel()}catch(e){}};
+const micOff=()=>{if(mic){cancelAnimationFrame(mic.f);mic.s.getTracks().forEach(t=>t.stop());mic.c.close();mic=null}};
+async function micOn(){
+ try{const s=await navigator.mediaDevices.getUserMedia({audio:true});const c=new (window.AudioContext||window.webkitAudioContext)();c.resume?.().catch(()=>{});const a=c.createAnalyser();a.fftSize=1024;c.createMediaStreamSource(s).connect(a);const b=new Float32Array(1024);mic={s,c,f:0};
+  const loop=()=>{a.getFloatTimeDomainData(b);let x=0;for(const v of b)x+=v*v;const db=20*Math.log10(Math.sqrt(x/b.length)+1e-6);level=level*.8+Math.max(0,Math.min(100,(db+55)*2))*.2;document.querySelectorAll('.meter i').forEach(e=>e.style.width=level+'%');mic.f=requestAnimationFrame(loop)};loop();micMsg=''}
+ catch(e){micMsg="The roar meter isn't available here. No bother, the session works fine without it."}
+ render()}
+
+const WALL=30;
+const full=()=>{const L=S.log[key()]||{};return S.voice[key()]&&S.doses.length&&S.doses.every(d=>L[d.id])};
+const layTile=()=>{if(full()&&!S.tiles[key()]){S.tiles[key()]=1;return true}return false};
+let VID=[],wallPic='',db=null,assets=null,store='wait',upMsg='',sure='',playing=null;
+const okId=x=>typeof x==='string'&&/^[\w-]+$/.test(x);
+const picture=`<svg viewBox="0 0 500 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="500" height="600" fill="#ffd23f"/><g fill="#fff3bf">${[...Array(12)].map((_,i)=>`<path transform="rotate(${i*30} 250 270)" d="M250 270L215-260H285z"/>`).join('')}</g><path d="M0 470H500V600H0z" fill="#00703c"/><path d="M0 496H500V522H0zM0 548H500V574H0z" fill="#fff"/><path d="M165 170C70 150 60 330 205 350M335 170C430 150 440 330 295 350" fill="none" stroke="#7d8f97" stroke-width="22"/><path d="M160 130H340C345 260 325 350 272 385V430H315V470H185V430H228V385C175 350 155 260 160 130z" fill="#c9d5da"/><path d="M160 130H215C205 260 215 340 240 388V430H228V385C175 350 155 260 160 130z" fill="#f4f8fa"/><rect x="148" y="116" width="204" height="24" rx="12" fill="#e6eef1"/><text x="250" y="262" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="62" fill="#04361f">1967</text></svg>`;
+function wall(){const n=Object.keys(S.tiles).length,w=Math.floor(n/WALL),m=n&&n%WALL===0?WALL:n%WALL;
+ /* laid like a real wall: bottom row first, left to right */
+ return `<section class="wrap"><h2>Jim's tile wall</h2><p>${m===WALL?'Wall finished. Lovely work, not a tile out of line!':m?`${m} of ${WALL} tiles laid.`:'Fill your clover to lay your first tile.'} Every full clover adds one.</p><div class="wall">${ALONE&&/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(S.wallPic)?`<img src="${S.wallPic}" alt="">`:okId(wallPic)?`<img src="/_blob/${wallPic}" alt="">`:picture}<div class="tiles" role="img" aria-label="${m} of ${WALL} tiles laid">${[...Array(WALL)].map((_,i)=>{const row=Math.floor(i/5),k=(5-row)*5+i%5;return `<i class="${k<m?'laid':''}"></i>`}).join('')}</div></div>${w&&m!==WALL?`<p class="note">Walls finished so far: ${w}.</p>`:''}</section>`}
+const okUrl=u=>typeof u==='string'&&/^https:\/\/\S+$/.test(u);
+const vids=()=>ALONE?S.msgs.filter(v=>v&&okUrl(v.url)&&typeof v.name==='string'):VID;
+function shrink(f){const u=URL.createObjectURL(f),im=new Image();
+ im.onload=()=>{const c=document.createElement('canvas');c.width=500;c.height=600;const k=Math.max(500/im.width,600/im.height),w=im.width*k,h=im.height*k;c.getContext('2d').drawImage(im,(500-w)/2,(600-h)/2,w,h);URL.revokeObjectURL(u);S.wallPic=c.toDataURL('image/jpeg',.8);save();upMsg=saveOK?'Photo added.':"That photo couldn't be saved on this phone.";render()};
+ im.onerror=()=>{URL.revokeObjectURL(u);say("That photo couldn't be read. Try a different one.")};im.src=u}
+function vlist(){if(ALONE)return vids().length?vids().map(v=>`<div class="done" style="margin:10px 0"><span>${esc(v.name)}${S.seen[v.id]?' (watched)':''}</span><span style="display:flex;gap:10px"><a class="btn small" target="_blank" rel="noopener" href="${esc(v.url)}">Open</a><button class="small" data-mdel="${esc(v.id)}">${sure===v.id?'Yes, delete':'Delete'}</button></span></div>`).join(''):'<p>No messages yet.</p>';
+ if(store==='wait')return '<p>Checking for messages...</p>';if(store==='off')return "<p>Messages can't be reached here. Sign in to Claude and open this page again.</p>";
+ return (VID.length?VID.map(v=>`<div class="done" style="margin:10px 0"><span>${esc(v.name)}${S.seen[v.id]?' (watched on this device)':''}</span><span style="display:flex;gap:10px"><button class="small" data-play="${esc(v.id)}">Watch</button>${assets?`<button class="small" data-vdel="${esc(v.id)}">${sure===v.id?'Yes, delete':'Delete'}</button>`:''}</span></div>`).join(''):'<p>No messages yet.</p>')}
+const upUI=()=>ALONE?`<label for="vn">Who is it from?<input id="vn" maxlength="40"></label><label for="vl" style="margin-top:12px">Link to the video<input id="vl" type="url" inputmode="url" autocapitalize="off"></label><button class="go" data-addmsg style="margin-top:14px">Add this message</button><p class="note">Put the video somewhere that gives you a share link, such as an unlisted YouTube video or a shared photo album. Then paste the link here, on Jim's phone.</p><h2 style="font-size:23px;margin-top:26px">Tile wall picture</h2><p>${S.wallPic?'Your own photo is on the wall.':'The wall shows the European Cup. You can swap in a family photo.'}</p><label for="wf">Photo<input id="wf" type="file" accept="image/*"></label>${S.wallPic?'<button class="small" data-wallreset style="margin-top:12px">Go back to the cup</button>':''}`:assets?`<label for="vn">Who is it from?<input id="vn" maxlength="40"></label><label for="vf" style="margin-top:12px">Video, up to about a minute<input id="vf" type="file" accept="video/mp4,video/webm,video/*"></label><button class="go" data-up style="margin-top:14px">Add this message</button><h2 style="font-size:23px;margin-top:26px">Tile wall picture</h2><p>${wallPic?'Your own photo is on the wall.':'The wall shows the European Cup. You can swap in a family photo.'}</p><label for="wf">Photo (JPG or PNG)<input id="wf" type="file" accept="image/jpeg,image/png,image/webp"></label>${wallPic?'<button class="small" data-wallreset style="margin-top:12px">Go back to the cup</button>':''}`:store==='ok'?'<p class="note">Only the person who owns this page, or an editor, can add messages.</p>':'';
+const paint=()=>{const v=document.getElementById('vlist');if(v)v.innerHTML=vlist()};
+const say=t=>{upMsg=t;const e=document.getElementById('upmsg');if(e)e.textContent=t};
+const useCap=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+/* ---- online copy of Jim's progress ----
+   config/jim = medicine times and level; days/<date> = that day's ticks.
+   This phone's own copy is shown at once; the online copy fills in and overrules it,
+   except for changes made here that have not been sent yet (S.dirty). */
+let net='wait',role=S.role||'jim',canWrite=null,localOnly=false,loaded=false,slow=false,remote=null,firstDays=true,flushing=false,pend=false,lastQ=null;
+const isJim=()=>role==='jim';
+const isDay=k=>/^\d{4}-\d\d-\d\d$/.test(k),isT=t=>typeof t==='string'&&/^\d\d:\d\d$/.test(t);
+const dayKeys=()=>[...new Set(['log','voice','felt','tiles'].flatMap(f=>Object.keys(S[f])))];
+const hasDay=k=>Object.keys(S.log[k]||{}).length||S.voice[k];
+const dayDoc=k=>({log:{...(S.log[k]||{})},voice:S.voice[k]||'',felt:S.felt[k]||'',tile:!!S.tiles[k]});
+const cfgDoc=()=>({doses:S.doses.map(d=>({id:d.id,t:d.t,n:d.n||''})),level:S.level,easy:S.easy});
+const dropDay=k=>{for(const f of ['log','voice','felt','tiles'])delete S[f][k]};
+function putDay(k,x){const log={};if(x.log&&typeof x.log==='object')for(const i in x.log)if(okId(i)&&isT(x.log[i]))log[i]=x.log[i];
+ dropDay(k);if(Object.keys(log).length)S.log[k]=log;if(isT(x.voice))S.voice[k]=x.voice;if(['easy','right','hard'].includes(x.felt))S.felt[k]=x.felt;if(x.tile)S.tiles[k]=1}
+function mergeDay(k,x){const mine=dayDoc(k);putDay(k,x);S.log[k]={...(S.log[k]||{}),...mine.log};if(mine.voice)S.voice[k]=mine.voice;if(mine.felt)S.felt[k]=mine.felt;if(mine.tile)S.tiles[k]=1}
+/* ticks made on this phone before online saving are kept aside, never thrown away */
+function backup(){try{if(!localStorage.getItem(KEY+'-old')&&dayKeys().some(hasDay))localStorage.setItem(KEY+'-old',JSON.stringify({log:S.log,voice:S.voice,felt:S.felt,tiles:S.tiles}))}catch(e){}}
+function migrate(){for(const k of dayKeys())if(isDay(k)&&hasDay(k)&&!remote[k]&&!S.dirty[k])S.dirty[k]=1;S.synced=true}
+function applyDays(q){lastQ=q;if(localOnly&&isJim())return;const def=!q.metadata?.fromCache,seen={};
+ for(const x of q.docs){const k=x.id;if(!isDay(k))continue;seen[k]=1;const v=x.data()||{};if(!S.dirty[k])putDay(k,v);else if(def&&firstDays)mergeDay(k,v)}
+ if(def){remote=seen;firstDays=false;loaded=true;slow=false;
+  if(isJim()&&S.auto&&!S.synced)migrate();
+  else if(canWrite&&(S.synced||!isJim())){if(!S.synced){backup();S.synced=true}for(const k of dayKeys())if(!seen[k]&&!S.dirty[k])dropDay(k)}}
+ save();flush();refresh()}
+function applyCfg(x){if(localOnly&&isJim())return;
+ if(x.exists){if(!S.dirty.cfg){const c=x.data()||{};if(Array.isArray(c.doses))S.doses=c.doses.filter(d=>d&&okId(d.id)&&isT(d.t)).slice(0,24).map(d=>({id:d.id,t:d.t,n:typeof d.n==='string'?d.n.slice(0,60):''}));if([1,2,3,4].includes(c.level))S.level=c.level;S.easy=Math.max(0,Math.min(3,c.easy|0))}}
+ else if(!x.metadata?.fromCache&&canWrite!==false)S.dirty.cfg=(S.dirty.cfg||0)+1;
+ save();flush();refresh()}
+async function flush(){if(flushing||!db||localOnly||!loaded)return;flushing=true;let bad=false;
+ for(let k;!bad&&(k=Object.keys(S.dirty)[0]);){const v=S.dirty[k];if(k!=='cfg'&&!isDay(k)){delete S.dirty[k];continue}
+  try{await db.doc(k==='cfg'?'config/jim':'days/'+k).set(k==='cfg'?cfgDoc():dayDoc(k));if(S.dirty[k]===v){delete S.dirty[k];save()}}
+  catch(e){bad=true;if(!['unavailable','resource_exhausted'].includes(e?.code))localOnly=true}}
+ flushing=false;pend=bad&&!localOnly;if(pend)setTimeout(flush,15000);noteUp()}
+const syncNote=()=>ALONE?'Everything is saved on this phone.':net==='wait'?'':net==='none'?'Saved on this phone only. Sign in to Claude to save online as well.':localOnly?(isJim()?'Saved on this phone only. To save online as well, ask the family to share the app with you as an editor.':"Jim's progress can only be seen by people invited as editors."):pend?'Not sent yet. The app will keep trying.':slow&&!loaded?(isJim()?"Can't reach the online copy just now. Your ticks are safe on this phone and will be sent later.":"Can't reach Jim's progress just now. This may be out of date."):loaded?(isJim()?'Saved online.':'Up to date.'):'';
+const noteUp=()=>{const e=document.getElementById('sync');if(e)e.textContent=syncNote()};
+/* redraw after news from the online copy, but never under someone typing */
+function refresh(){if(view==='home'||view==='progress')render();else if(view==='family'){const a=document.activeElement;if(!(a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName))&&!busy&&!['nt','nn','vn','vl'].some(i=>document.getElementById(i)?.value)&&!document.getElementById('vf')?.files.length)render()}noteUp()}
+/* the owner's phone watches by default; anyone else's is taken to be Jim's. Family settings can change it. */
+const who=useCap('user').then(async u=>{if(!u)return;
+ try{const e=await u.canEdit();if(e===true||e===false)canWrite=e}catch(e){}
+ if(!S.role)try{const o=await u.isOwner();if(o===true||o===false){role=S.role=o?'family':'jim';S.auto=true;save()}}catch(e){}
+ if(canWrite===false)localOnly=true;if(lastQ)applyDays(lastQ);else refresh()});
+async function startSync(d){await Promise.race([who,new Promise(r=>setTimeout(r,4000))]);net='on';
+ const t=setTimeout(()=>{if(!loaded){slow=true;refresh()}},10000);
+ d.collection('days').onSnapshot(q=>{if(!q.metadata?.fromCache)clearTimeout(t);applyDays(q)},()=>{clearTimeout(t);slow=true;refresh()});
+ d.doc('config/jim').onSnapshot(applyCfg,()=>{});refresh()}
+useCap('db').then(d=>{db=d;if(!d){store='off';net='none';paint();refresh();return}
+ startSync(d);
+ const t=setTimeout(()=>{if(store==='wait'){store='off';paint()}},10000);
+ d.collection('videos').onSnapshot(q=>{clearTimeout(t);store='ok';VID=q.docs.map(x=>({id:x.id,...x.data()})).filter(v=>okId(v.asset)&&typeof v.name==='string').sort((a,b)=>(a.at||0)-(b.at||0));paint();if(view==='reward')render()},()=>{clearTimeout(t);store='off';paint()});
+ d.doc('config/wall').onSnapshot(x=>{wallPic=x.exists&&okId(x.data().asset)?x.data().asset:'';if(view==='progress')render();const u=document.getElementById('upui');if(u&&!document.getElementById('vn')?.value&&!document.getElementById('vf')?.files.length)u.innerHTML=upUI()},()=>{})});
+useCap('assets').then(a=>{assets=a;const u=document.getElementById('upui');if(u){u.innerHTML=upUI();paint();const n=document.getElementById('vn');if(n&&keepVn)n.value=keepVn}});
+let busy=false,keepVn='';
+async function upload(f,done){if(busy)return;if(!db||!assets)return say('Adding files is not available here.');if(f.size>32*1024*1024)return say('That file is too big. The limit is 32 MB, so try a shorter one, or send it to yourself on WhatsApp first, which shrinks it.');
+ busy=true;say('Adding it now. Keep this page open...');
+ let up;try{up=await assets.upload(f);await done(up.id);say('Added.')}catch(e){if(up)assets.delete(up.id).catch(()=>{});say(e?.code==='unsupported_type'?(e.message||'That type of file is not supported.')+' iPhone videos often need to be MP4: send it to yourself on WhatsApp, save it, and add the saved copy.':e?.code==='quota_or_state'?'The app is full. Delete an old message and try again.':"That didn't save. Check your signal and try again.")}
+ busy=false}
+/* new messages come first; after a voice session, old favourites come round again */
+const nextVid=()=>{const a=vids();return a.find(v=>!S.seen[v.id])||(fromVoice&&a.length?a[dayNo()%a.length]:null)};
+let fromVoice=false;
+const video=()=>`<div class="hoops"></div><div class="wrap stack"><h1>From ${esc(playing.name)}</h1><video src="/_blob/${esc(playing.asset)}" controls playsinline autoplay></video><p id="vmsg" aria-live="polite"></p><button class="gold" data-go="${playing.from}">Done</button></div>`;
+function play(id,from){const v=VID.find(x=>x.id===id);if(!v)return;playing={...v,from};if(from!=='family'){S.seen[id]=1;save()}go('video');app.querySelector('video').onerror=()=>{const m=document.getElementById('vmsg');if(m)m.textContent="This one won't play here. Ask the family to send it again."}}
+const miles=()=>Object.values(S.log).reduce((a,l)=>a+Object.keys(l||{}).length,0)*DOSE+Object.keys(S.voice).length*VOICE;
+const trips=()=>Math.floor(miles()/TRIP);
+function go(v){view=v;if(v!=='voice'){clearInterval(tick);tick=null;hush();asleep();if(v!=='ready')micOff()}render();scrollTo(0,0)}
+
+/* our own four-leaf clover: n leaves filled, the rest pale */
+const clover=(n,on,off,label)=>`<svg class="clover" viewBox="0 0 100 112" ${label?`role="img" aria-label="${label}"`:'aria-hidden="true"'}><path d="M50 50Q54 84 70 106" fill="none" stroke="${n?on:off}" stroke-width="6" stroke-linecap="round"/>${[0,1,2,3].map(i=>`<path transform="rotate(${i*90+45} 50 50)" d="M50 49C29 37 22 21 32 10C39 3 48 6 50 15C52 6 61 3 68 10C78 21 71 37 50 49z" fill="${i<n?on:off}"/>`).join('')}</svg>`;
+const hero=()=>`<header class="hero"><div class="wrap"><div class="brand">${clover(4,'#fff','#fff')}<h1>From Parky to Paradise</h1></div></div>
+<svg viewBox="0 0 900 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A road running over green hills to a floodlit stadium">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00703c"/><stop offset="1" stop-color="#8fd6a8"/></linearGradient></defs>
+<rect width="900" height="300" fill="url(#sky)"/>
+<path d="M0 190Q150 130 330 180T640 165T900 185V300H0z" fill="#4aa871"/>
+<g><path d="M300 176V118q150-46 300 0v58z" fill="#fff"/><path d="M300 118q150-46 300 0v16q-150-44-300 0z" fill="#04361f"/><path d="M314 146q136-36 272 0v10q-136-34-272 0z" fill="#00703c"/><path d="M314 164q136-30 272 0v10H314z" fill="#00703c"/>
+<g stroke="#04361f" stroke-width="6"><path d="M286 178V62M614 178V62"/></g><g fill="#ffd23f"><rect x="262" y="44" width="48" height="24" rx="4"/><rect x="590" y="44" width="48" height="24" rx="4"/></g></g>
+<path d="M0 230Q220 160 450 178T900 215V300H0z" fill="#17874c"/>
+<path d="M440 176h22C470 215 330 220 420 250Q500 275 560 300H250Q270 262 330 244C250 220 440 210 440 176z" fill="#04361f"/>
+<path d="M451 184C452 214 330 226 372 246Q400 262 405 300" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="12 12"/>
+</svg></header><div class="hoops" aria-hidden="true"></div>`;
+
+const band=()=>`<header class="hero slim"><div class="wrap"><div class="brand">${clover(4,'#fff','#fff')}<h1>From Parky to Paradise</h1></div></div></header><div class="hoops" aria-hidden="true"></div>`;
+const roadLine=()=>{const m=miles()%TRIP,n=STOPS.find(s=>s[1]>m);return m?`${n[1]-m} miles to ${n[0]}`:trips()?'Back home, ready for the next trip':'The road starts here'};
+function road(){const m=miles()%TRIP,n=trips();
+ return `<section class="wrap"><h2>${roadLine()}</h2>
+ <div class="road" role="img" aria-label="${m} of ${TRIP} miles"><i style="width:${m/TRIP*100}%"></i></div>
+ <ul class="stops">${STOPS.map(s=>`<li class="${m>=s[1]?'on':''}">${s[0]}</li>`).join('')}</ul>
+ <p class="note">Each medicine ticked is ${DOSE} miles. A voice session is ${VOICE}.${n?` Trips to Celtic Park so far: ${n}.`:''}</p></section>`}
+function week(){const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-i);return d});
+ return `<section class="wrap"><h2>Last seven days</h2><table><tr><th>Day</th><th>Medicines ticked</th><th>Voice</th></tr>${days.map(d=>{const k=key(d);return `<tr><td>${d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</td><td>${Object.keys(S.log[k]||{}).length||'None'}</td><td>${S.voice[k]?'Done'+({easy:', too easy',right:', just right',hard:', too hard'}[S.felt[k]]||''):'Not done'}</td></tr>`}).join('')}</table></section>`}
+const progress=()=>hero()+`<div class="wrap" style="padding-bottom:0"><button class="small" data-go="home">Back</button></div>`+road()+wall()+week()+`<div class="hoops" aria-hidden="true"></div><div class="wrap"><button data-go="home">Back</button></div>`;
+
+/* today's jobs in time order, with minutes until each is due */
+function today(){const k=key(),L=S.log[k]||{},n=new Date(),mins=n.getHours()*60+n.getMinutes(),vd=S.voice[k];
+ const D=[...S.doses].sort((a,b)=>a.t<b.t?-1:1).map(d=>({...d,at:L[d.id],soon:+d.t.slice(0,2)*60+ +d.t.slice(3)-mins}));
+ const total=D.length+1,got=D.filter(d=>d.at).length+(vd?1:0);
+ return{D,vd,got,total,leaves:Math.floor(got/total*4)}}
+const takeBtn=(d,c)=>`<button class="${c}" data-take="${esc(d.id)}">${d.soon<-60?'I did take this one':"I've taken it"}</button>`;
+const lateNote=`<p class="note"><b>Running late or missed one?</b> Do what your Parkinson's nurse, doctor or pharmacist has told you, and never take two doses together to catch up.</p>`;
+const doseRow=(x,right)=>`<div class="dose"><div><div class="big">${esc(nice(x.t))}</div>${x.n?`<div>${esc(x.n)}</div>`:''}</div>${right}</div>`;
+
+/* Jim's page: the one next job first, then the rest of the day */
+function home(){if(!isJim())return watch();
+ const T=today(),h=new Date().getHours(),due=T.D.find(x=>!x.at&&x.soon<=15),later=T.D.find(x=>!x.at&&x.soon>15),top=due||(T.vd?later:null);
+ const card=due?`<section class="next"><div class="wrap stack"><div><p class="up">Next up</p><h2>${esc(nice(due.t))} medicine</h2>${due.n?`<p>${esc(due.n)}</p>`:''}${due.soon<-30?lateNote:''}</div>${takeBtn(due,'gold')}</div></section>`
+  :!T.vd?`<section class="next"><div class="wrap stack"><div><p class="up">Next up</p><h2>Ten minutes for your voice</h2><p class="note">Today: ${esc(talkLine())}, and a song from ${esc(SONGS[dayNo()%SONGS.length][1])}.</p></div><button class="gold" data-go="ready">Start your voice exercises</button></div></section>`
+  :later?`<section class="calm"><div class="wrap"><p class="up">Next up</p><h2>${esc(nice(later.t))} medicine</h2>${later.n?`<p>${esc(later.n)}</p>`:''}<p>Nothing to do until then. Put your feet up, Jim.</p></div></section>`
+  :`<section class="calm"><div class="wrap"><h2>All done for today</h2><p>${T.D.length?'Every medicine ticked and your voice session done.':'Your voice session is done.'} See you tomorrow, Jim.</p></div></section>`;
+ const rest=T.D.filter(x=>x!==top).map(x=>doseRow(x,x.at?`<div class="done"><span>Taken, ticked at ${esc(nice(x.at))}</span><button class="small" data-undo="${esc(x.id)}">Undo</button></div>`:x.soon>15?`<div class="note">Not due yet</div>`:takeBtn(x,'go'))).join('')
+  +(due||T.vd?`<div class="dose"><div><div class="big">Voice</div></div>${T.vd?`<div class="done"><span>Done at ${esc(nice(T.vd))}</span><button class="small" data-go="ready">Go again</button></div>`:`<button class="go" data-go="ready">Start voice exercises</button>`}</div>`:'')
+  +(T.D.length?'':`<div class="dose"><div>No medicine times yet.</div><button data-go="family">Add medicine times</button></div>`);
+ const tiles=Object.keys(S.tiles).length;
+ return band()+`<div class="wrap" style="padding-bottom:16px"><div class="today">${clover(T.leaves,'#00703c','#cfe3d6',T.leaves+' of 4 clover leaves filled today')}<div><p style="font-size:26px"><b>${h<12?'Good morning':h<18?'Good afternoon':'Good evening'}, Jim.</b></p><p>${T.leaves===4?'A full four-leaf clover today. Magic!':T.leaves?`${T.leaves} of 4 leaves filled. Keep going!`:'Fill all four leaves of your clover today.'}</p></div></div>${saveOK?'':'<p>This browser is not letting the app save your ticks.</p>'}</div>`+card+(rest?`<section class="wrap"><h2>Rest of today</h2>${rest}</section>`:'')+`<div class="hoops" aria-hidden="true"></div><div class="wrap stack"><button data-go="progress" style="display:block">My progress<div style="font-size:18px;font-weight:400">${roadLine()}. ${tiles} ${tiles===1?'tile':'tiles'} laid.</div></button><button class="small" data-go="family">Family settings</button><p class="note" id="sync" aria-live="polite">${syncNote()}</p></div>`}
+
+/* a family phone: watch only */
+function watch(){const T=today(),st=x=>x.at?`Taken, ticked at ${esc(nice(x.at))}`:x.soon>15?'Not due yet':x.soon<-60?'Not ticked. Over an hour late.':'Due now, not ticked yet';
+ return band()+`<div class="wrap stack" style="padding-bottom:8px"><div class="text" style="white-space:normal;font-size:20px"><b>Family view.</b> This phone shows how Jim is getting on. It can't tick anything off for him.</div><div class="today">${clover(T.leaves,'#00703c','#cfe3d6',T.leaves+' of 4 clover leaves filled today')}<div><p style="font-size:26px"><b>Jim today: ${T.got} of ${T.total} done</b></p><p class="note" id="sync" aria-live="polite">${syncNote()}</p></div></div></div>
+ <section class="wrap"><h2>Today</h2>${T.D.map(x=>doseRow(x,`<div class="${x.at?'done':''}">${st(x)}</div>`)).join('')}<div class="dose"><div><div class="big">Voice</div></div><div class="${T.vd?'done':''}">${T.vd?`Done at ${esc(nice(T.vd))}${({easy:'. He found it too easy.',right:'. He found it just right.',hard:'. He found it too hard.'}[S.felt[key()]]||'')}`:'Not done yet'}</div></div></section>
+ <div class="hoops" aria-hidden="true"></div><div class="wrap stack"><button class="go" data-go="progress">Jim's progress</button><button data-go="ready">Try the voice session</button><button data-go="family">Family settings</button></div>`}
+
+const ready=()=>`<div class="wrap stack"><button class="small" data-go="home">Back</button><h1>Ready, Jim?</h1>
+<p>Get a glass of water and a chair you can sit up tall in. Aim for a <b>strong, clear voice, never a strained one</b>. Stop if it hurts, your voice turns scratchy, or you feel dizzy.</p>
+${isJim()?'':"<p><b>Try-out.</b> This one won't count towards Jim's day.</p>"}<button class="gold" data-start>Kick off</button>
+<div class="two"><button data-coach>Coach's voice: ${S.coach?'on':'off'}</button>${mic?'<div><b>Roar meter is on.</b> Say hello!<div class="meter"><i></i></div></div>':micMsg?`<p>${micMsg}</p>`:'<button data-mic>Turn on the roar meter</button>'}</div>
+<p class="note">The roar meter uses the microphone to show how strong your voice is. Nothing is recorded.</p><p class="note">Can't hear the coach? Turn the volume up and take the phone off silent. If you leave the app or the screen goes off, the exercise pauses and waits for you.</p></div>`;
+
+const el=()=>V.paused?V.at:V.at+(Date.now()-V.t0)/1000;
+function startStep(i){V.i=i;V.at=0;V.t0=Date.now();V.paused=false;speak(STEPS[i].kind==='speech'?TALK[talk(V.sp).k][1]:STEPS[i].say);render();scrollTo(0,0)}
+function voice(){let st=STEPS[V.i],mid='';if(st.kind==='speech'){const x=TALK[talk(V.sp).k];st={...st,n:x[0],say:x[1]}}
+ if(st.kind==='speech'){const T=talk(V.sp),p=T.p;mid=`<h2>${esc(p[0])}</h2><div class="text">${esc(p[1])}</div>${p[2]?`<p>${esc(p[2])}</p><a class="btn go" target="_blank" rel="noopener" href="${yt(p[3])}">Find it on YouTube</a>`:`<p class="note">${T.k==='story'?'Keep going until the clock runs out. Little details are good.':'Finished early? Go again, even bigger.'}</p>`}<button data-other="sp">Give me something different</button>`}
+ else if(st.kind==='song'){const p=SONGS[V.so%SONGS.length];mid=`<h2>${esc(p[0])}</h2><p>${esc(p[1])}</p><a class="btn go" target="_blank" rel="noopener" href="${yt(p[0]+' '+p[1]+' karaoke lyrics')}">Find the words and music on YouTube</a><p class="note">Come back here when you've had a good sing.</p><button data-other="so">Give me a different song</button>`}
+ else mid=`<div class="cue" id="cue"></div>`;
+ return `<div class="wrap stack"><div class="top"><span>Part ${V.i+1} of ${STEPS.length}</span><span class="clock" id="clock"></span></div><h1>${st.n}</h1><p style="margin:0">${st.say}</p>${mid}${mic?'<div class="meter"><i></i></div>':''}
+ <div class="two"><button data-pause>${V.paused?'Carry on':'Pause'}</button><button class="go" data-next>${V.i<STEPS.length-1?'Next part':'Finish'}</button></div><button class="small" data-go="home">Stop for today</button></div>`}
+function beat(){if(!V||view!=='voice')return;const st=STEPS[V.i],e=el(),s=e-LEAD,c=document.getElementById('cue'),k=document.getElementById('clock');
+ const left=Math.max(0,Math.ceil(st.len-Math.max(0,s)));if(k)k.textContent=V.paused?'Paused':left?Math.floor(left/60)+':'+pad(left%60):'Time. Finish up';
+ if(c&&!V.paused){const r=s<0?['Get ready',Math.ceil(-s),false]:left?st.cue(s):['Well done','',false];const t=r[0]+(r[1]?' '+r[1]:'');if(c.dataset.t!==t){c.dataset.t=t;c.innerHTML=`<div>${esc(r[0])}<div style="font-size:.6em">${r[1]}</div></div>`;c.classList.toggle('voiceon',r[2]);c.classList.toggle('long',r[0].length>32)}}
+ if(!left&&!st.hold&&!V.paused)next()}
+function next(){if(V.i<STEPS.length-1)return startStep(V.i+1);const k=key();let arrived=false,tiled=false,first=isJim()&&!S.voice[k];if(first){const b=trips();S.voice[k]=hm(new Date());arrived=trips()>b;tiled=layTile();save(k)}V=null;back=arrived;fromVoice=true;if(!isJim()){why="That's the try-out finished. It doesn't count towards Jim's day.";return go('reward')}why=`That's your voice session done.${first?` ${VOICE} miles up the road.`:''}${tiled?' Full clover, and a new tile on your wall!':''}`;go('felt')}
+
+function win(t,a){why=t;back=a;go('reward')}
+const felt=()=>`<div class="hoops"></div><div class="wrap stack"><h1>Well done, Jim!</h1><p style="font-size:26px">How did that feel?</p><button data-felt="easy">Too easy</button><button class="go" data-felt="right">Just right</button><button data-felt="hard">Too hard</button><p class="note">If your voice is sore or hoarse, rest it. If that keeps happening, tell your speech therapist or Parkinson's nurse.</p></div>`;
+function feel(f){S.felt[key()]=f;let m='';
+ if(f==='hard'){S.easy=0;if(S.level>1){S.level--;m=` We'll make the next one easier.`}else m=` That's the gentlest level, so have a word with your speech therapist about it.`}
+ else if(f==='easy'){S.easy++;if(S.easy>1&&S.level<4){S.level++;S.easy=0;m=` We'll step it up next time.`}else m=S.level<4?` If the next one is easy too, we'll step it up.`:` You're on the top level already!`}
+ else S.easy=0;
+ save(key(),'cfg');why+=m;go('reward')}
+const reward=()=>`<div class="hoops"></div><div class="wrap stack"><h1>${back?"You've made it to Paradise!":'Get in, Jim!'}</h1><p style="font-size:24px">${esc(why)}</p>${back?'<div class="text" style="white-space:normal"><b>Time for a phone call.</b> Ring the family and give them your best speech or song from this week.</div>':''}${(v=>v?(ALONE?`<a class="btn gold" target="_blank" rel="noopener" data-seenmsg="${esc(v.id)}" href="${esc(v.url)}">${S.seen[v.id]?'Watch again':'New message'} from ${esc(v.name)}</a>`:`<button class="gold" data-play="${esc(v.id)}">${S.seen[v.id]?'Watch again':'New message'} from ${esc(v.name)}</button>`):'')(nextVid())}<h2>Pick your reward</h2>
+<a class="btn go" target="_blank" rel="noopener" data-clip href="${yt(CLIPS[S.clip%CLIPS.length][1])}">Watch: ${esc(CLIPS[S.clip%CLIPS.length][0])}</a>
+${Object.keys(QUIZ).map(k=>`<button data-quiz="${k}">${QUIZ[k][0]}</button>`).join('')}
+<button class="small" data-go="home">Not now, take me home</button></div>`;
+
+function quizStart(k){const n=QUIZ[k][1].length,o=S.q[k]||0;S.q[k]=(o+3)%n;save();Q={k,i:0,ok:0,pick:null,qs:[0,1,2].map(j=>{const q=QUIZ[k][1][(o+j)%n];return{q:q[0],r:q[1],a:q.slice(1).map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}})};go('quiz')}
+function quiz(){if(Q.i>2)return `<div class="hoops"></div><div class="wrap stack"><h1>${Q.ok} out of 3</h1><p>${['The next one is yours, Jim.','One on the board. Good stuff.','Two out of three. Solid.','A perfect hat-trick!'][Q.ok]}</p><button class="gold" data-go="home">Back to the road</button></div>`;
+ const c=Q.qs[Q.i];return `<div class="wrap stack"><div>Question ${Q.i+1} of 3</div><h2>${esc(c.q)}</h2>${c.a.map((a,i)=>`<button data-ans="${i}" ${Q.pick!==null?'disabled':''} class="${Q.pick===null?'':a===c.r?'right':i===Q.pick?'wrong':''}">${esc(a)}</button>`).join('')}
+ ${Q.pick===null?'':`<p aria-live="polite" style="font-size:26px"><b>${c.a[Q.pick]===c.r?'Correct!':'Not this time. It was '+esc(c.r)+'.'}</b></p><button class="gold" data-qn>${Q.i<2?'Next question':'See your score'}</button>`}</div>`}
+
+function family(){
+ return `<div class="wrap stack"><button class="small" data-go="home">Back</button><h1>Family settings</h1>
+ ${ALONE?'':`<section><h2>This phone</h2><p>Jim's phone ticks things off. A family phone only watches how he's getting on.</p><div class="two">${[['jim',"Jim's phone"],['family','Family phone']].map(x=>`<button data-role="${x[0]}" aria-pressed="${role===x[0]}" class="${role===x[0]?'go':''}">${x[1]}${role===x[0]?' (now)':''}</button>`).join('')}</div><p class="note" id="sync" aria-live="polite">${syncNote()}</p><p class="note">For Jim's phone to save online, share the app with his own Claude account as an editor.</p></section>`}
+ <section><h2>Medicine times</h2><p>Copy these from the prescription. Change them whenever the prescription changes. The app only keeps a tick list. It does not sound an alarm, so on his iPhone add each medicine in the Health app, under Medications, and turn on reminders.</p>
+ ${S.doses.map(d=>`<div class="set"><label for="t${esc(d.id)}">Time<input id="t${esc(d.id)}" type="time" data-t="${esc(d.id)}" value="${esc(d.t)}"></label><label for="n${esc(d.id)}">Name or note<input id="n${esc(d.id)}" data-n="${esc(d.id)}" value="${esc(d.n)}" maxlength="60"></label><button class="small" data-del="${esc(d.id)}">Remove</button></div>`).join('')}
+ <h2 style="font-size:23px;margin-top:22px">Add a time</h2><div class="set"><label for="nt">Time<input id="nt" type="time"></label><label for="nn">Name or note<input id="nn" maxlength="60"></label><button class="small go" data-add>Add</button></div><p id="msg" aria-live="polite"></p></section>
+ <section><h2>Video messages for Jim</h2><p>New messages show up at the top of his rewards. After a voice session, old ones come round again.</p><div id="vlist">${vlist()}</div><div id="upui">${upUI()}</div><p id="upmsg" aria-live="polite">${esc(upMsg)}</p></section>
+ <section><h2>Voice exercise level</h2><p>Jim is asked how each session felt. "Too hard" drops a level straight away. "Too easy" twice running moves up one. You can also set it here.</p><div class="stack">${[1,2,3,4].map(i=>`<button data-level="${i}" aria-pressed="${S.level===i}" class="${S.level===i?'go':''}" style="display:block">${LEVELS[i].n}${S.level===i?' (now)':''}<div style="font-size:18px;font-weight:400">${LEVELS[i].d}</div></button>`).join('')}</div></section>
+ <section><h2>Coach's voice</h2>${voices.length?`<p>Tap a voice to hear it. The choice is kept on this phone.</p><div class="stack"><button data-cv="auto" aria-pressed="${!voices.some(v=>v.voiceURI===S.coachVoice)}" class="${voices.some(v=>v.voiceURI===S.coachVoice)?'':'go'}" style="display:block">Best match<div style="font-size:18px;font-weight:400">${tts?"Claude's own voice":'Scottish if this phone has one, otherwise British'}</div></button>${cvList().map((v,i)=>`<button data-cv="${i}" aria-pressed="${v.voiceURI===S.coachVoice}" class="${v.voiceURI===S.coachVoice?'go':''}" style="display:block">${esc(v.name)}<div style="font-size:18px;font-weight:400">${esc(accent(v))}</div></button>`).join('')}</div>${voices.some(scot)?'':`<p class="note">This phone isn't offering a Scottish voice. On an iPhone you can try adding one: Settings, Accessibility, Spoken Content, Voices, English, then Fiona under English (Scotland). Then close the app and open it again.</p>`}`:`<p>${tts?"The coach is using Claude's own voice here. This device isn't offering any other voices.":"This device isn't offering any voices, so the coach's words are shown on screen only."}</p>`}</section>
+ ${ALONE?'<p class="note">Ticks, miles and tiles are kept on this phone only. Clearing the browser\'s history and website data would erase them.</p>':''}
+ <p class="note">Before Jim starts, ask his speech and language therapist to look over the voice session. Parkinson's UK helpline: 0808 800 0303.</p>
+ <p class="note">An unofficial family project, not connected to Celtic Football Club.</p></div>`}
+
+function render(){app.innerHTML=({home,progress,ready,voice,felt,reward,quiz,family,video})[view]();beat()}
+app.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
+ if(d.go)go(d.go);
+ else if(d.take){if(!isJim())return;const k=key(),L=S.log[k]=S.log[k]||{};if(L[d.take])return;const b=trips();L[d.take]=hm(new Date());const a=trips()>b,t=layTile();save(k);fromVoice=false;win(`Medicine ticked off. ${DOSE} miles up the road.${t?' Full clover, and a new tile on your wall!':''}`,a)}
+ else if(d.undo){delete (S.log[key()]||{})[d.undo];delete S.tiles[key()];save(key());render()}
+ else if('coach' in d){S.coach=!S.coach;save();render()}
+ else if('mic' in d)micOn();
+ else if('start' in d){STEPS=plan(S.level);V={sp:dayNo(),so:dayNo()};view='voice';clearInterval(tick);tick=setInterval(beat,200);startStep(0);awake()}
+ else if('pause' in d){if(V.paused){V.t0=Date.now();V.paused=false}else return pauseIt();render()}
+ else if('next' in d)next();
+ else if(d.other){V[d.other]++;render()}
+ else if(d.play)play(d.play,view);
+ else if(d.vdel){const v=VID.find(x=>x.id===d.vdel);if(sure!==d.vdel){sure=d.vdel;paint()}else{sure='';db.doc('videos/'+d.vdel).delete().then(()=>assets.delete(v.asset)).then(()=>say('Deleted.')).catch(()=>say("That didn't delete. Try again."))}}
+ else if('up' in d){const n=document.getElementById('vn').value.trim(),f=document.getElementById('vf').files[0];if(!n||!f)return say(n?'Choose a video first.':'Say who it is from first.');upload(f,id=>db.collection('videos').add({name:n,asset:id,at:Date.now()})).then(()=>{if(upMsg==='Added.'){const u=document.getElementById('upui');if(u)u.innerHTML=upUI()}})}
+ else if('seenmsg' in d){S.seen[d.seenmsg]=1;save()}
+ else if('addmsg' in d){const n=document.getElementById('vn').value.trim(),u=document.getElementById('vl').value.trim();if(!n)return say('Say who it is from first.');if(!okUrl(u))return say('Paste a link that starts with https://');S.msgs.push({id:'m'+Date.now(),name:n.slice(0,40),url:u});save();upMsg='Added.';render()}
+ else if(d.mdel){if(sure!==d.mdel){sure=d.mdel;paint()}else{sure='';S.msgs=S.msgs.filter(v=>v.id!==d.mdel);save();say('Deleted.');paint()}}
+ else if('wallreset' in d&&ALONE){S.wallPic='';save();upMsg='';render()}
+ else if('wallreset' in d)db.doc('config/wall').delete().catch(()=>say("That didn't save. Try again."));
+ else if(d.felt)feel(d.felt);
+ else if(d.level){S.level=+d.level;S.easy=0;save('cfg');render()}
+ else if(d.cv){const v=cvList()[+d.cv];S.coachVoice=d.cv==='auto'||!v?'':v.voiceURI;save();render();speak('Hello Jim. Sit up tall, and take a big breath in.',true)}
+ else if(d.role){if(!S.synced)backup();role=S.role=d.role;S.auto=false;S.synced=true;save();render();scrollTo(0,0)}
+ else if('clip' in d){S.clip++;save()}
+ else if(d.quiz)quizStart(d.quiz);
+ else if(d.ans){if(Q.pick===null){Q.pick=+d.ans;if(Q.qs[Q.i].a[Q.pick]===Q.qs[Q.i].r)Q.ok++;render()}}
+ else if('qn' in d){Q.i++;Q.pick=null;render();scrollTo(0,0)}
+ else if(d.del){S.doses=S.doses.filter(x=>x.id!==d.del);save('cfg');render()}
+ else if('add' in d){const t=document.getElementById('nt').value,n=document.getElementById('nn').value.trim();if(!t){document.getElementById('msg').textContent='Choose a time first.';return}S.doses.push({id:'d'+Date.now(),t,n});save('cfg');render()}
+});
+app.addEventListener('change',e=>{if(ALONE&&e.target.id==='wf'&&e.target.files[0]){shrink(e.target.files[0]);return}if(e.target.id==='wf'&&e.target.files[0]){upload(e.target.files[0],id=>db.doc('config/wall').set({asset:id}));return}const d=e.target.dataset,x=S.doses.find(o=>o.id===(d.t||d.n));if(!x)return;if(d.t){if(e.target.value)x.t=e.target.value}else x.n=e.target.value.trim();save('cfg')});
+setInterval(()=>{if(view==='home')render()},60000);
+document.addEventListener('visibilitychange',()=>{if(view==='voice'&&V){if(document.hidden){if(!STEPS[V.i].hold&&!V.paused)pauseIt()}else{awake();mic?.c.resume?.().catch(()=>{})}}else if(!document.hidden){flush();if(view==='home')render()}});
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({playing,fromVoice,vn:document.getElementById('vn')?.value,view,V:V&&{...V,at:el(),paused:true},Q,why,back,nt:document.getElementById('nt')?.value,nn:document.getElementById('nn')?.value}));
+const boot=d=>{if(d?.view){({view,V,Q,why,back,playing,fromVoice}=d);if(view==='voice')tick=setInterval(beat,200)}render();keepVn=d?.vn||'';if(d?.nt)document.getElementById('nt').value=d.nt;if(d?.nn)document.getElementById('nn').value=d.nn};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+loadVoices();
+}
+</script></body></html>
